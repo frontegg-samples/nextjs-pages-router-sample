@@ -49,9 +49,11 @@ Update the `.env.local` file in the root directory with your Frontegg credential
 FRONTEGG_BASE_URL=<YOUR_BASE_URL>
 FRONTEGG_CLIENT_ID=<YOUR_CLIENT_ID>
 FRONTEGG_APP_ID=<YOUR_APP_ID>
-FRONTEGG_ENCRYPTION_PASSWORD=<YOUR_ENCRYPTION_PASSWORD>
+FRONTEGG_ENCRYPTION_PASSWORD=<64_HEX_CHARACTERS>
 FRONTEGG_HOSTED_LOGIN=<true|false>
 ```
+
+`FRONTEGG_ENCRYPTION_PASSWORD` is empty in `.env.local`. Generate your own with `openssl rand -hex 32` and do not commit it.
 
 ### 3. Clone the repository - 
 
