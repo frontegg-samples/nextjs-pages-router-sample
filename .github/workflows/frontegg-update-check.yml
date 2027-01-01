@@ -76,6 +76,7 @@ jobs:
         if: steps.check-updates.outputs.update_available == 'true'
         run: |
           # Run build command to ensure everything works with the new version
+          export FRONTEGG_ENCRYPTION_PASSWORD="$(openssl rand -hex 32)" # throwaway value, only for this build check
           if npm run build; then
             echo "build_failed=false" >> $GITHUB_OUTPUT
             echo "Build successful with updated package"
